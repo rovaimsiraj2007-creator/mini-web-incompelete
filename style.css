@@ -1,0 +1,97 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+display: flex;
+justify-content: space-between;
+margin-left: 150px;
+margin-right: 150px;
+align-items: center;
+padding: 20px;
+height: 70px;
+}
+
+header img{
+    width: 200px;
+}
+
+header nav{
+    display: flex;
+    gap: 80px;
+
+}
+
+header a{
+    text-decoration: none;
+    color: black;
+    font-family:sans-serif;
+}
+
+nav b{
+    color:rgb(0, 173, 238); ;
+}
+
+header a:hover{
+Color: rgb(0, 173, 238);
+}
+
+header a:active{
+    Color: rgb(0, 173, 238);
+    font-weight: bold;
+}
+
+.mainbox{
+    background-color: #1A4354 ;
+    display: flex;
+    height: 760px;
+    align-items: center;
+    justify-content: center;
+    font-family:sans-serif;
+    position: relative;
+
+}
+
+.mainbox h1{
+    color: aliceblue;
+    font-size: 60px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.mainbox button{
+    font-size: 20px;
+    display: flex;
+    margin: auto;
+    background-color: aliceblue;
+    color:  rgb(0, 173, 238);
+    justify-content: center;
+    padding: 15px 25px;
+    width: 180px;
+    border: 1px solid white;
+    border-radius: 99px;
+    transition: all 0.3s ease-in-out;
+}
+
+.mainbox button:hover{
+    background-color:#1A4354;
+    color: aliceblue;
+    border: 1px solid white;
+}
+
+.product{
+    /* display: inline-block;
+    justify-content: center;
+    align-items:flex-end ; */
+    position: absolute;
+    bottom: 50px;
+
+}
+
+.product h2{
+    color: white;
+    font-size: 25px;
+    text-align: center;
+    margin-top: 20px;
+}
